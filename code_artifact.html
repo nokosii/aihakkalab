@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>水水客庄線上展示計畫：專業策展提案簡報</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #3b82f6;
+            --accent: #0d9488;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+        body {
+            background-color: #cbd5e1;
+            display: grid;
+            gap: 60px;
+            place-items: center;
+            min-height: 100vh;
+            padding: 60px 0;
+            font-family: 'Noto Sans TC', sans-serif;
+            color: var(--dark);
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            position: relative;
+            padding: 40px 50px;
+            background-image: 
+                radial-gradient(circle at 100% 0%, rgba(59, 130, 246, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 0% 100%, rgba(13, 148, 136, 0.06) 0%, transparent 40%);
+        }
+        h1, h2, h3 { color: var(--primary); font-weight: 700; line-height: 1.2; }
+        .slide-title { font-size: 32px; margin-bottom: 15px; border-bottom: 4px solid var(--secondary); padding-bottom: 4px; display: inline-block; font-family: 'Playfair Display', serif; }
+        
+        /* 放大兩倍的字體設定 */
+        p, li, th, td, span, strong { font-size: 30px; line-height: 1.4; color: var(--gray); }
+        .slide-container h2.slide-title { font-size: 40px; }
+        .slide-container h3 { font-size: 32px; }
+        
+        .content-area { display: flex; flex-direction: column; flex-grow: 1; width: 100%; justify-content: center; }
+        
+        .highlight { color: var(--secondary); font-weight: 700; }
+        .accent { color: var(--accent); font-weight: 700; }
+
+        /* Layouts */
+        .title-layout { display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100%; text-align: center; }
+        .title-layout h1 { font-size: 64px; font-family: 'Playfair Display', serif; margin-bottom: 15px; color: var(--primary); }
+        .title-layout .subtitle { font-size: 36px; color: var(--accent); margin-top: 10px; }
+        .title-layout .meta { font-size: 28px; color: var(--gray); margin-top: 20px; }
+
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; height: 100%; align-items: center; }
+        .three-column { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; height: 100%; align-items: stretch; }
+
+        .card { background: var(--light); padding: 18px 22px; border-radius: 12px; border-left: 6px solid var(--secondary); display: flex; flex-direction: column; justify-content: center; }
+        .card h3 { font-size: 32px; margin-bottom: 8px; color: var(--primary); }
+        .card p, .card li { font-size: 26px; }
+
+        ul { list-style: none; padding-left: 0; }
+        li { position: relative; padding-left: 30px; margin-bottom: 8px; }
+        li::before { content: '\f043'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; left: 0; top: 6px; color: var(--secondary); font-size: 20px; }
+
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #e2e8f0; font-size: 24px; }
+        th { background-color: var(--primary); color: white; font-weight: 500; font-size: 26px; }
+        tr:nth-child(even) { background-color: #f8fafc; }
+
+        .badge { display: inline-block; padding: 6px 16px; background: #e0f2fe; color: #0369a1; border-radius: 20px; font-size: 26px; font-weight: 700; margin-bottom: 10px; }
+        .archive-tag { background: #f1f5f9; border: 1px dashed var(--accent); padding: 2px 6px; border-radius: 4px; font-size: 22px; color: var(--accent); font-family: monospace; display: inline-block; margin-top: 3px; }
+    </style>
+<style>
+  .lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+</style></head>
+<body>
+
+    <!-- Slide 1: Title -->
+    <div class="slide-container" id="slide1">
+        <div class="title-layout">
+            <span class="badge">專業策展企劃提案簡報</span>
+            <h1>水脈相連 ‧ 智匯客庄</h1>
+            <p class="subtitle">客家委員會客家文化發展中心「水水客庄線上展示計畫」提案簡報</p>
+            <p class="meta">提案團隊：國立聯合大學客家研究學院、牧仁資訊、茁思科技、瞬息科技 聯合團隊<br>中華民國 115 年 9 月</p>
+        </div>
+    </div>
+
+    <!-- Slide 2: Curatorial Narrative & Concept -->
+    <div class="slide-container" id="slide2">
+        <h2 class="slide-title">一、專業策展敘事與核心脈絡</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div class="card">
+                    <h3><i class="fa-solid fa-compass"></i> 雙核心地理對照敘事</h3>
+                    <p>打破單一敘事，以<span class="highlight">「北部桃竹苗丘陵台地」</span>與<span class="highlight">「南部高屏六堆平原」</span>地理環境為經，常民生活與水權為緯，立體對照先民因應不同水文環境所發展出的生存智慧。</p>
+                </div>
+                <div class="card">
+                    <h3><i class="fa-solid fa-layer-group"></i> 從硬核文史到五感沉浸</h3>
+                    <p>深度結合客發中心典藏之古文書與普查檔案。透過數位轉譯，將契約與地籍資料化為年輕化互動遊戲與 ASMR 劇場，落實數位博物館近用。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 3: Zone 1 & 2 -->
+    <div class="slide-container" id="slide3">
+        <h2 class="slide-title">二、策展規劃：【圳路築跡】北部與南部水利</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div class="card">
+                    <h3>展區一：算水為財的北部丘陵</h3>
+                    <p><strong>聚焦：水權資本化與人工暗渠</strong></p>
+                    <ul>
+                        <li><strong>核心文資：</strong>《光緒曾永發仝姪分鬮書》與大湖水尾坪圳《水甲會簿》。</li>
+                        <li><span class="accent">識別碼：</span><span class="archive-tag">thcdc-od-109055_JDJ0010</span></li>
+                        <li><strong>互動：</strong>「拈鬮」分家模擬器、古契字解碼器、VR 穿龍洞。</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>展區二：延水結柵的六堆平原</h3>
+                    <p><strong>聚焦：庄際讓水與跨族群水權談判</strong></p>
+                    <ul>
+                        <li><strong>核心文資：</strong>《邱永鎬派下族譜》與敬業堂「褒忠」牌匾。</li>
+                        <li><span class="accent">識別碼：</span><span class="archive-tag">thcdc-an-112001A_cly0004</span></li>
+                        <li><strong>互動：</strong>永月圳分水沙盤、輪水番齒輪、尖炮城塔防。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 4: Zone 3 & 4 -->
+    <div class="slide-container" id="slide4">
+        <h2 class="slide-title">三、策展規劃：當代水景斷裂與神聖水信仰</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div class="card">
+                    <h3>展區三：當代水景的現代性斷裂</h3>
+                    <p><strong>聚焦：埤塘消逝與南部生態共生</strong></p>
+                    <ul>
+                        <li><strong>核心文資：</strong>民國59年石門大圳灌區《廢溜證明》與佳冬淹水牆。</li>
+                        <li><span class="accent">識別碼：</span><span class="archive-tag">thcdc-gsan-112027_hkt2037</span></li>
+                        <li><strong>互動：</strong>千塘時光滑桿、AR 3米3淹水牆、護雉蓮盟手遊。</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>展區四：守水的神與成神的人</h3>
+                    <p><strong>聚焦：北部伯公秩序 vs 南部恩公英雄</strong></p>
+                    <ul>
+                        <li><strong>核心文資：</strong>新埔文山水頭福德宮碑拓、六龜新威水圳恩公祠（黃仙人）。</li>
+                        <li><span class="accent">識別碼：</span><span class="archive-tag">thcdc-gsar-109098_xpt1028</span></li>
+                        <li><strong>互動：</strong>客庄風水師空間解謎、仙人開圳跑酷。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 5: Zone 5 & 6 -->
+    <div class="slide-container" id="slide5">
+        <h2 class="slide-title">四、策展規劃：洗衫坑公德、大風草與奇幻傳說</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div class="card">
+                    <h3>展區五：洗衫坑與生活水民俗</h3>
+                    <p><strong>聚焦：公共社交 vs 身體禮俗</strong></p>
+                    <ul>
+                        <li><strong>核心文資：</strong>龍潭大平洗衫窟「洗當淨」題詩與萬巒大風草紀錄。</li>
+                        <li><span class="accent">識別碼：</span><span class="archive-tag">2015-325-1-D-a-l0010</span></li>
+                        <li><strong>互動：</strong>洗衫坑 ASMR 聽音辨位、大風草藥劑師烹水。</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>展區六：客庄水神話與奇幻傳說</h3>
+                    <p><strong>聚焦：伯公鏡奇蹟、金鴨母與祭水儀式</strong></p>
+                    <ul>
+                        <li><strong>核心文資：</strong>東勢七分伯公鏡湧泉與老埤村五穀宮神農鑾轎。</li>
+                        <li><span class="accent">識別碼：</span><span class="archive-tag">hch-archive-2-78-27947</span></li>
+                        <li><strong>互動：</strong>伯公水盆 AR 淨水、金鴨母繪本、五穀爺祭水音遊。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 6: O2O & AI Integration -->
+    <div class="slide-container" id="slide6">
+        <h2 class="slide-title">五、O2O 虛實導流與 AI 智慧互動</h2>
+        <div class="content-area">
+            <div class="three-column">
+                <div class="card">
+                    <h3><i class="fa-solid fa-robot"></i> 多語 AI 導覽秘書</h3>
+                    <p>支援客語六腔（四海大平安等）ASR 與 TTS，民眾可以母語無障礙提問互動，打破數位隔閡。</p>
+                </div>
+                <div class="card">
+                    <h3><i class="fa-solid fa-shield-halved"></i> 防幻覺知識庫（RAG）</h3>
+                    <p>以官方古文書與檔案為唯一事實基礎，由 AI 隨機出題測驗並即時語音評分，確保學術正確性。</p>
+                </div>
+                <div class="card">
+                    <h3><i class="fa-solid fa-qrcode"></i> 實體場館核銷變現</h3>
+                    <p>線上破關派發動態 QR Code，引導民眾親赴臺灣客家文化館或六堆園區打卡兌換文創品，精準引流人潮。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 7: Project Management & Schedule -->
+    <div class="slide-container" id="slide7">
+        <h2 class="slide-title">六、專案管理與五階段時程管控</h2>
+        <div class="content-area">
+            <table>
+                <thead>
+                    <tr>
+                        <th>階段</th>
+                        <th>辦理期限</th>
+                        <th>工作重點摘要說明</th>
+                        <th>撥付比例</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>第一階段</strong></td>
+                        <td>決標日起 20 日前</td>
+                        <td>提送第一期工作報告書（團隊人力配置與工作計畫）</td>
+                        <td>10%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>第二階段</strong></td>
+                        <td>116 年 3 月 31 日前</td>
+                        <td>提送第二期工作報告書、展示內容盤點與視覺定稿</td>
+                        <td>20%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>第三階段</strong></td>
+                        <td>116 年 8 月 31 日前</td>
+                        <td>提送第三期工作報告書、系統建置與內部測試成果</td>
+                        <td>30%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>第四階段</strong></td>
+                        <td>116 年 11 月 30 日前</td>
+                        <td>提送第四期工作報告書、系統正式上線（含 AI 與 O2O）</td>
+                        <td>30%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>第五階段</strong></td>
+                        <td>117 年 3 月 1 日前</td>
+                        <td>提送第五期工作報告書、發表會、教育訓練與驗收</td>
+                        <td>10%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Slide 8: Budget & Conclusion -->
+    <div class="slide-container" id="slide8">
+        <h2 class="slide-title">七、經費分配與聯合團隊總結</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>經費類別</th>
+                            <th>金額（新臺幣元）</th>
+                            <th>比例</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>人事費</strong></td>
+                            <td>NT$1,512,000</td>
+                            <td>30.24%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>業務費</strong></td>
+                            <td>NT$3,033,450</td>
+                            <td>60.67%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>行政管理費</strong></td>
+                            <td>NT$454,545</td>
+                            <td>9.09% (上限10%)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>稅金</strong></td>
+                            <td>NT$0</td>
+                            <td>0.00% (依法免計)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>採購總額</strong></td>
+                            <td><strong>NT$4,999,995</strong></td>
+                            <td><strong>100.00%</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="card">
+                    <h3><i class="fa-solid fa-award"></i> 聯合團隊核心優勢</h3>
+                    <ul>
+                        <li><strong>學術實務結合：</strong>聯大文史底蘊結合頂尖科技研發。</li>
+                        <li><strong>嚴謹文史轉譯：</strong>六大展區精確對應客發中心典藏。</li>
+                        <li><strong>滴水不漏資安：</strong>高規格 SSDLC 與零大陸設備承諾。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
